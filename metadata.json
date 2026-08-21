@@ -1,0 +1,6 @@
+{
+  "name": "NoteFlow",
+  "description": "Production-quality Android Notepad app with offline-first storage, checklist mode, smart organization, Material 3 design, and Capacitor Android build support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

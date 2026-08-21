@@ -66,6 +66,11 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
 
           <div className="min-w-0 flex items-center gap-2.5">
+            <img
+              src="/logo.png"
+              alt="NoteFlow"
+              className="w-9 h-9 rounded-xl object-contain shrink-0 bg-gray-100 dark:bg-[#1A1D26] border border-gray-200/70 dark:border-gray-800 p-0.5"
+            />
             <h1 className="text-xl font-bold tracking-tight text-gray-900 dark:text-white truncate flex items-center gap-2">
               <span>{getTitle()}</span>
               {selectedTag && onClearTagFilter && (

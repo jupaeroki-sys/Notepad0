@@ -70,8 +70,12 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
           >
             {/* App Brand Header */}
             <div className="p-6 mb-1 flex items-center gap-3.5 border-b border-gray-100 dark:border-gray-800">
-              <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-md shadow-indigo-600/20">
-                N
+              <div className="w-12 h-12 rounded-2xl bg-gray-100 dark:bg-[#111318] border border-gray-200 dark:border-gray-800 flex items-center justify-center shadow-md overflow-hidden shrink-0">
+                <img
+                  src="/logo.png"
+                  alt="NoteFlow logo"
+                  className="w-full h-full object-contain p-0.5"
+                />
               </div>
               <div>
                 <h1 className="font-bold text-xl tracking-tight text-gray-900 dark:text-white flex items-center gap-1.5">

@@ -467,9 +467,14 @@ export default function App() {
       {/* Main Screen Content */}
       <main className="flex-1 max-w-5xl w-full mx-auto px-4 py-4 sm:py-6 pb-28">
         {isLoading ? (
-          <div className="flex flex-col items-center justify-center py-24 text-gray-400 space-y-3">
-            <div className="w-8 h-8 border-3 border-indigo-600 border-t-transparent rounded-full animate-spin" />
-            <p className="text-sm font-semibold">Loading NoteFlow...</p>
+          <div className="flex flex-col items-center justify-center py-24 text-gray-400 space-y-4">
+            <div className="w-20 h-20 rounded-3xl bg-gray-100 dark:bg-[#111318] border border-gray-200 dark:border-gray-800 shadow-lg flex items-center justify-center overflow-hidden">
+              <img src="/logo.png" alt="NoteFlow" className="w-full h-full object-contain p-1" />
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin" />
+              <p className="text-sm font-semibold">Loading NoteFlow...</p>
+            </div>
           </div>
         ) : totalVisibleNotes === 0 ? (
           /* Empty State */
